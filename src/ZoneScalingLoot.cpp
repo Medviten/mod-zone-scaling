@@ -281,7 +281,7 @@ namespace
             && proto->RequiredCityRank == 0
             && proto->ScalingStatDistribution == 0
             && proto->AllowableClass == uint32(-1)
-            && proto->AllowableRace == uint32(-1);
+            && proto->AllowableRace == RaceMask::All();
     }
 
     void BuildGearPool()
